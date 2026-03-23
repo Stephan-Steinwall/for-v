@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-950: #09090b;
+  --color-zinc-400: #a1a1aa;
+  --color-zinc-300: #d4d4d8;
+}
+
+body {
+  @apply bg-zinc-950 text-zinc-300;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow: hidden; /* Prevent scrolling for the single-page experience */
+}
+
+/* Custom CSS to remove textarea highlight/outline and scrollbar */
+textarea {
+  resize: none;
+  outline: none;
+  border: none;
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+textarea::-webkit-scrollbar {
+  display: none;
+}
